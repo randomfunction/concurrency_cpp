@@ -1,0 +1,1 @@
+Thread pool is a collection of pre-initialized threads that are ready to perform tasks. 
